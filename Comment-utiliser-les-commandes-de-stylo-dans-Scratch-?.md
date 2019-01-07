@@ -1,5 +1,3 @@
-# Comment utiliser les commandes de stylo dans Scratch ?
-
 Les commandes de la zone **"stylo"** dans Scratch permettent de tracer des formes parfaites !
 
 En premier, je vais choisir un lutin en forme de crayon.
