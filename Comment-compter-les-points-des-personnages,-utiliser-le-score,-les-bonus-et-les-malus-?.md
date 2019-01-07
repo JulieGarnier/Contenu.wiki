@@ -19,3 +19,16 @@ Ici, je vais dire à mon lutin que si il touche la couleur jaune, qui est la cou
 En commandes ça donne :
 
 ![Blocs expliqués plus haut](https://www.magicmakers.fr/sites/default/files/public/scorebloc1.png)
+
+* Si couleur jaune touchée alors ajouter 1 à score.
+* Je prends la boucle de condition dans `Contrôle`, le capteur de couleur dans `Capteurs`, et ajouter 1 à score dans `Données`
+
+**Pour le malus, c'est pareil !**
+
+Je lui dis que si la couleur rouge est touchée, il perdra des points, grâce à la commande 
+![Commande si couleur rouge touchée alors](https://www.magicmakers.fr/sites/default/files/public/scorerouge.png)
+
+
+Pour que mon jeu se finisse : Je vais dans `Opérateurs` et je vais dire à Scratch que si mon score est égal à 200 points alors le chat va dire "Gagné!" et le jeu va s'arrêter. 
+
+![Commande dire gagné pendant 2 secondes](https://www.magicmakers.fr/sites/default/files/public/scorefin_0.png)
