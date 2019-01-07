@@ -1,5 +1,3 @@
-# Comment utiliser les messages, créer des conversations entre mes personnages avec Scratch ?
-
 Pour rendre son projet vivant avec Scratch, on peut créer des interactions entre les personnages
 Pour cela on peut utiliser les commandes qui s'appellent des **"Messages"** dans ![Evènements](https://www.magicmakers.fr/sites/default/files/public/inter_evenement.png) .
 
