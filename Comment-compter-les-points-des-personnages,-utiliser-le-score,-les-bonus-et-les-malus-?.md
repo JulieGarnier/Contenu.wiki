@@ -32,3 +32,5 @@ Je lui dis que si la couleur rouge est touchée, il perdra des points, grâce à
 Pour que mon jeu se finisse : Je vais dans `Opérateurs` et je vais dire à Scratch que si mon score est égal à 200 points alors le chat va dire "Gagné!" et le jeu va s'arrêter. 
 
 ![Commande dire gagné pendant 2 secondes](https://www.magicmakers.fr/sites/default/files/public/scorefin_0.png)
+
+_Copyright du tutorial Magic Makers_
